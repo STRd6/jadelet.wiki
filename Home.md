@@ -1,1 +1,1 @@
-Welcome to the hamlet wiki!
+Welcome to the Jadelet wiki!
